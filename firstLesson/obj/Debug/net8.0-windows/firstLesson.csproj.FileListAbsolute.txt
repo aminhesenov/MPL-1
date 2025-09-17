@@ -1,0 +1,17 @@
+D:\C# lesson\firstLesson\firstLesson\bin\Debug\net8.0-windows\firstLesson.exe
+D:\C# lesson\firstLesson\firstLesson\bin\Debug\net8.0-windows\firstLesson.deps.json
+D:\C# lesson\firstLesson\firstLesson\bin\Debug\net8.0-windows\firstLesson.runtimeconfig.json
+D:\C# lesson\firstLesson\firstLesson\bin\Debug\net8.0-windows\firstLesson.dll
+D:\C# lesson\firstLesson\firstLesson\bin\Debug\net8.0-windows\firstLesson.pdb
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.Form1.resources
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.csproj.GenerateResource.cache
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.AssemblyInfoInputs.cache
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.AssemblyInfo.cs
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.csproj.CoreCompileInputs.cache
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.dll
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\refint\firstLesson.dll
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.pdb
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.genruntimeconfig.cache
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\ref\firstLesson.dll
+D:\C# lesson\firstLesson\firstLesson\obj\Debug\net8.0-windows\firstLesson.Properties.Resources.resources
